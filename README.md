@@ -1,2 +1,20 @@
-# instant-insight-capture
-在日常阅读文章、评论或内部文档时，人们经常会复制有启发的文字，但不希望中断主线任务去分类或整理。 本系统允许用户以极快的方式保存文本（粘贴 + 可选确认标签），自动生成并演化标签体系，并支持通过语义搜索和标签导航在任何时候快速找回原文，即使一周后也能依靠关键词或标签定位内容。
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/drive/1f6B7nLndWRrFdwUh2-b21RqlVEMy3-9O
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
